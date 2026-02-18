@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Corporate | Official</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS to ensure section switching works perfectly */
+        .corp-section {
+            display: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+        .active-section {
+            display: block !important;
+            opacity: 1 !important;
+            transform: translateY(0);
+        }
+        .nav-btn.active {
+            border-bottom: 3px solid #fc8019;
+            color: #fc8019;
+        }
+    </style>
+</head>
+<body class="premium-home-bg">
+
+    <div class="globe-stage">
+        <div id="globe-pivot" class="globe-rotator">
+            
+            <header class="navbar glass-nav">
+                <div class="logo-section">
+                    <img src="swiggy.webp" alt="Swiggy" class="corp-logo">
+                    <div class="logo shimmer-text">Swiggy</div>
+                </div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><button class="nav-btn active" onclick="showSection('about', event)">About Swiggy</button></li>
+                        <li><button class="nav-btn" onclick="showSection('businesses', event)">Our Businesses</button></li>
+                        <li><button class="nav-btn" onclick="showSection('everyone', event)">Delivering For Everyone</button></li>
+                        <li><button class="nav-btn" onclick="showSection('contact', event)">Contact Us</button></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main class="content-body">
+                <div class="container">
+                    
+                 <section id="about" class="corp-section active-section">
+    <div class="about-hero">
+        <h1 class="about-heading">ABOUT US</h1>
+        <p class="about-subtext">
+            Swiggy is a new-age consumer-first organization offering an easy-to-use convenience platform, accessible through a unified app.
+        </p>
+    </div>
+
+    <div class="services-stage">
+        <div class="center-swiggy-pin pop-up">
+            <img src="swiggy.webp" alt="Swiggy" width="100" height="100">
+        </div>
+    <div class="service-item pop-up delay-1" style="top: 15%; left: 30%;">
+                                <div class="icon-circle zoom-hover"><img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png"></div>
+                                <span>Food</span>
+                            </div>
+                            <div class="service-item pop-up delay-2" style="top: 15%; right: 30%;">
+                                <div class="icon-circle zoom-hover"><img src="https://cdn-icons-png.flaticon.com/512/4264/4264674.png"></div>
+                                <span>Instamart</span>
+                            </div>
+                            <div class="service-item pop-up delay-3" style="bottom: 10%; left: 25%;">
+                                <div class="icon-circle zoom-hover"><img src="https://cdn-icons-png.flaticon.com/512/3163/3163195.png"></div>
+                                <span>Dineout</span>
+                            </div>
+                            <div class="service-item pop-up delay-4" style="bottom: 10%; right: 25%;">
+                                <div class="icon-circle zoom-hover"><img src="https://cdn-icons-png.flaticon.com/512/9561/9561688.png"></div>
+                                <span>Genie</span>
+                            </div></div>
+
+    <div class="careers-wrapper">
+        <h2 class="careers-title">— CAREERS AT SWIGGY —</h2>
+        <div class="careers-layout">
+            <div class="careers-text-side">
+                <p>When you work at Swiggy, you're joining a culture of innovation, teamwork, and endless possibilities. We believe in empowering our employees to take charge of their careers and make a real impact. Whether you're a software engineer, a marketing guru, a logistics expert, or someone who loves delivering exceptional customer experiences, there's a place for you at Swiggy.</p>
+                <p>If you're excited about making a difference and want to be part of a team that's transforming the way people live, then we want to hear from you!</p>
+                <p>Explore our current openings and embark on your next career adventure with Swiggy. Let's deliver unparalleled convenience together!</p>
+                <button class="know-more-btn">Know more</button>
+            </div>
+            <div class="careers-image-side" >
+                <img src="career.webp" alt="Swiggy Team" class="rounded-team-img" >
+            </div>
+        </div>
+    </div>
+
+    <div class="management-wrapper">
+        <button class="show-more-btn">Management team</button><br><br><br>
+        <div class="team-grid">
+            <div class="member-card"><img src="p1.webp" alt="Member 1"><h3>Sriharsha Majety</h3><p>CEO & Co-founder</p></div>
+            <div class="member-card"><img src="p2.webp" alt="Member 2"><h3>Rohit Kapoor</h3><p>CEO - Food Marketplace</p></div>
+            <div class="member-card"><img src="p3.webp" alt="Member 3"><h3>Phani Kishan</h3><p>Co-founder</p></div>
+            <div class="member-card"><img src="p4.webp" alt="Member 4"><h3>Madhusudhan Rao</h3><p>CTO</p></div>
+            <div class="member-card"><img src="p5.webp" alt="Member 5"><h3>Ashish Chatly</h3><p>CFO</p></div>
+        </div>
+        <div class="show-more-box">
+            <button class="show-more-btn">Show More <span class="arrow-down">∨</span></button>
+        </div>
+    </div>
+</section>
+                            
+                    </section>
+
+                    <section id="businesses" class="corp-section">
+                       <center> <h1 class="biz-main-heading"><b>OUR BUSINESSES</b></h1></center>
+                        <div class="biz-card-container">
+                            <div class="biz-card-vertical reveal-pop">
+                                <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg" class="zoom-img-fixed">
+                                <h3>Food Delivery</h3>
+                                <p>On our Food Delivery marketplace, users can conveniently search and discover multiple restaurant listings, browse their menus, place food orders, pay seamlessly, and track order deliveries.</p>
+                            </div>
+                            <div class="biz-card-vertical reveal-pop delay-1">
+                                <img src="https://images.pexels.com/photos/5966431/pexels-photo-5966431.jpeg" class="zoom-img-fixed">
+                                <h3>Instamart</h3>
+                                <p>On Instamart, users can access and browse a wide selection of grocery and household items. These orders are fulfilled through our dark stores and delivered in minutes.</p>
+                            </div>
+                            <div class="biz-card-vertical reveal-pop delay-2">
+                                <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg" class="zoom-img-fixed">
+                                <h3>Dineout</h3>
+                                <p>Dineout facilitates a user's eating-out experience, through which users can discover restaurants, access menus, make reservations, and benefit from attractive promotions.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="everyone" class="corp-section">
+                        <h1 class="biz-main-heading">DELIVERING FOR EVERYONE</h1>
+                        <p class="sub-text-centered">Multiple benefits across the ecosystem for consumers, partners and riders</p>
+                        <div class="everyone-grid">
+                            <div class="everyone-card reveal-pop"><img src="d1.webp" class="hover-zoom"><span>Swiggy One</span></div>
+                            <div class="everyone-card reveal-pop delay-1"><img src="d2.webp" class="hover-zoom"><span>HDFC Credit Card</span></div>
+                            <div class="everyone-card reveal-pop delay-2 featured"><img src="d3.webp" class="hover-zoom"><span>Ride With Swiggy</span></div>
+                            <div class="everyone-card reveal-pop delay-3"><img src="d4.webp" class="hover-zoom"><span>Partner Programme</span></div>
+                            <div class="everyone-card reveal-pop delay-4"><img src="d5.webp" class="hover-zoom"><span>Flavour Meets Fame</span></div>
+                        </div>
+                    </section>
+
+                   <section id="contact" class="corp-section">
+    <div class="contact-container reveal-crystallize">
+        
+        <div class="contact-info-side">
+            <h1 class="contact-main-title">Customer Support</h1>
+            <p class="support-email">Email: <strong>support@swiggy.in</strong></p>
+            
+            <div class="social-wrapper">
+                <p class="find-us-text">Find us on</p>
+                <div class="social-horizontal-row">
+                    <div class="icon-box">in</div>
+                    <div class="icon-box">ig</div>
+                    <div class="icon-box">fb</div>
+                    <div class="icon-box">tw</div>
+                </div>
+            </div>
+
+            <div class="office-details-box">
+                <h3 class="office-header">Corporate Office</h3>
+                <p class="address-text">
+                    No. 55, Sy No. 8-14, Ground Floor, I&J Block, Embassy TechVillage, <br>
+                    Outer Ring Road, Devarabisanahalli, Bengaluru 560 103, Karnataka, India.
+                </p>
+                <p class="cin-text">
+                    <strong>Corporate Identity Number:</strong> L74110KA2013PLC096530
+                </p>
+                <button class="get-directions-btn"> Get Directions </button>
+            </div>
+        </div>
+
+         <div class="contact-form-side">
+            <div class="glass-form-card">
+                <h2 class="form-title">Get in touch</h2>
+                <form class="corporate-form">
+                    <input type="text" placeholder="Full Name" class="form-input" required>
+                    <input type="email" placeholder="Work Email" class="form-input" required>
+                    
+                    <select class="form-select">
+                        <option>Company Size(employee)</option>
+                        <option>1-50</option>
+                        <option>50-200</option>
+                        <option>200+</option>
+                    </select>
+                    
+                    <textarea placeholder="Enter Message" rows="3" class="form-textarea"></textarea>
+                    
+                    <button type="submit" class="prime-btn-orange">Request a Demo</button>
+                </form>
+                
+                <p class="form-footer">By contacting us you agree to the <span>Terms and Conditions</span> and <span>Privacy Policy</span></p>
+            </div>
+
+            <img src="s1.webp" class="floating-food sandwich zoom-hover">
+            <img src="s2.webp" class="floating-food salad zoom-hover">
+        </div>
+    </div>
+    
+</section>
+                </div>
+            </main>
+            <footer class="swiggy-footer-main">
+    <div class="footer-top-grid">
+        <div class="footer-col brand-col">
+            <div class="f-logo-box">
+                <img src="swiggy.webp" alt="S" class="f-logo-img">
+                <span class="f-logo-text">Swiggy</span>
+            </div>
+            <p class="copyright">© 2026 Swiggy Limited</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+                <li>About Us</li>
+                <li>Swiggy Corporate</li>
+                <li>Careers</li>
+                <li>Team</li>
+                <li>Swiggy One</li>
+                <li>Swiggy Instamart</li>
+                <li>Swiggy Dineout</li>
+                <li>Minis</li>
+                <li>Pyng</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact us</h4>
+            <ul>
+                <li>Help & Support</li>
+                <li>Partner With Us</li>
+                <li>Ride With Us</li>
+            </ul>
+            <h4 style="margin-top: 40px;">Legal</h4>
+            <ul>
+                <li>Terms & Conditions</li>
+                <li>Cookie Policy</li>
+                <li>Privacy Policy</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Available in:</h4>
+            <ul>
+                <li>Bangalore</li>
+                <li>Gurgaon</li>
+                <li>Hyderabad</li>
+                <li>Delhi</li>
+                <li>Mumbai</li>
+                <li>Pune</li>
+            </ul>
+            <div class="city-selector">685 cities <span>▼</span></div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Life at Swiggy</h4>
+            <ul>
+                <li>Explore With Swiggy</li>
+                <li>Swiggy News</li>
+                <li>Snackables</li>
+            </ul>
+            <h4 style="margin-top: 40px;">Social Links</h4>
+            <div class="social-links-row">
+                <i class="fab fa-linkedin"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-pinterest"></i>
+                <i class="fab fa-twitter"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-app-bar-full">
+    <div class="footer-app-bar-content">
+        <p class="app-bar-text">For better experience, download the Swiggy app now</p>
+        <div class="app-store-btns">
+            <img src="app-store.avif" alt="App Store" class="zoom-hover-avif">
+            <img src="play-store.avif" alt="Google Play" class="zoom-hover-avif">
+        </div>
+    </div>
+</div>
+</footer>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId, event) {
+            // Hide all
+            document.querySelectorAll('.corp-section').forEach(s => s.classList.remove('active-section'));
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            
+            // Show target
+            const target = document.getElementById(sectionId);
+            target.classList.add('active-section');
+            if(event) event.currentTarget.classList.add('active');
+
+            // Reset animations
+            const anims = target.querySelectorAll('.pop-up, .reveal-pop');
+            anims.forEach(a => {
+                a.style.animation = 'none';
+                a.offsetHeight;
+                a.style.animation = null;
+            });
+        }
+    </script>
+</body>
+</html>

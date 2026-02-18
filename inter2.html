@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg" class="top-logo" alt="Prime Video">
+        
+        <div class="auth-card">
+            <h1>Create Account</h1>
+            
+            <label for="name">Your name</label>
+            <input type="text" id="name" placeholder="First and last name">
+
+            <label for="mobile">Mobile number</label>
+            <div class="mobile-row">
+                <select>
+                    <option>GB +44</option>
+                </select>
+                <input type="tel" id="mobile" placeholder="Mobile number">
+            </div>
+
+            <label for="pass">Password</label>
+            <input type="password" id="pass" placeholder="At least 6 characters">
+            
+            <div class="info-msg">
+                <span class="info-icon">i</span>
+                <span>Passwords must be at least 6 characters.</span>
+            </div>
+
+            <p class="verification-text">
+                To verify your number, we will send you a text message with a temporary code. Message and data rates may apply.
+            </p>
+
+            <button class="verify-btn">Verify mobile number</button>
+
+            <div class="card-footer">
+                <p>Already have an account? <a href="#">Sign in <span>&rsaquo;</span></a></p>
+                <p class="legal">By creating an account, you agree to the Amazon <br> <a href="#">Conditions of Use and Privacy Notice</a>.</p>
+            </div>
+        </div>
+
+        <div class="bottom-links">
+            <a href="#">Terms and Privacy Notice</a>
+            <a href="#">Send us feedback</a>
+            <a href="#">Help</a>
+        </div>
+    </div>
+</body>
+</html>
